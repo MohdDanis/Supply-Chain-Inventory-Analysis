@@ -1,23 +1,45 @@
 # Supply Chain & Inventory Analysis
 
-Which products need replenishment, and where should a buyer look first? I analyzed inventory status, unit sales, supplier performance, and shipping times across **21,726 products** using Excel and Power BI with DAX measures.
+Which products need replenishment, and where should a buyer look first? This analysis covers **15,000 unique products** in the workbook's `Cleaned_Data` table, using Excel and Power BI with DAX measures.
 
-![Supply chain dashboard showing stock status, top-selling products, supplier performance, and shipping times](Supply_Chain_Inventory_Analysis_Dashboard.png)
+## Power BI dashboard
+
+The two report pages below are actual Power BI exports rendered as lossless 8K UHD (7680 × 4320) PNGs. The interactive report includes category, supplier, warehouse and stock-status filters. These previews show the unfiltered dataset.
+
+### 1. Executive overview
+
+![Power BI executive overview: revenue, profit, margin, units sold, inventory value and performance comparisons](Supply_Chain_Inventory_Analysis_Dashboard.png)
+
+### 2. Inventory, replenishment & shipping
+
+![Power BI inventory overview: product counts, stock risk, warehouse and category comparisons, and shipping days by supplier](Supply_Chain_Inventory_Analysis_Inventory_Dashboard.png)
+
+## Key metrics
+
+| Metric | Value |
+| --- | ---: |
+| Revenue | ₹3.08 billion |
+| Profit | ₹612.92 million |
+| Profit margin (total profit / total revenue) | 19.92% |
+| Units sold | 2,222,508 |
+| Inventory value | ₹4.14 billion |
+| Average shipping time | 5.50 days |
 
 ## Inventory findings
 
-| Stock status | Share of products |
-| --- | ---: |
-| Healthy | 58.1% |
-| Reorder required | 29.3% |
-| Out of stock | 12.6% |
+| Stock status | Products | Share |
+| --- | ---: | ---: |
+| Healthy stock | 12,008 | 80.05% |
+| Reorder required | 2,960 | 19.73% |
+| Out of stock | 32 | 0.21% |
 
-**41.9% of products** were either out of stock or flagged for reorder. A practical starting point for replenishment is to check those products against the best sellers by units sold. This gives buyers a way to prioritize shortages affecting the fastest-moving items.
+**2,992 products (19.95%)** were either out of stock or flagged for reorder. Prioritize those products against units sold to identify shortages affecting high-demand items.
 
 ## Supplier and shipping performance
 
-- Electronics led the categories with approximately ₹8.7 billion in revenue and ₹1.73 billion in profit.
-- Supplier_19 accounted for approximately ₹4.8 billion in revenue and ₹0.83 billion in profit, the highest supplier contribution on both measures.
-- Average shipping time was 3.76 days across the dataset. The dashboard groups sales by shipping time so readers can examine how order volume varies with delivery speed.
+- Fashion led revenue and profit by category, with approximately ₹792.04 million in revenue and ₹157.85 million in profit.
+- Supplier E recorded the highest revenue (₹630.68 million).
+- Chennai had the largest count of at-risk products (625); Sports had the highest count by category (766).
+- Average shipping time was 5.50 days; the report compares average shipping days across suppliers.
 
-[Explore the workbook](Supply_Chain_Inventory_Analysis.xlsx) · [Read the business summary](Supply_Chain_Inventory_Analysis_Summary.docx)
+[Explore the source workbook](Supply_Chain_Inventory_Analysis.xlsx) · [Original business summary](Supply_Chain_Inventory_Analysis_Summary.docx) (earlier analysis; use the updated figures above for this workbook).
